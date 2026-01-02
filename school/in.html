@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>School CRUD System</title>
+<link rel="stylesheet" href="in.css">
+
+</head>
+<body>
+<div id="crud">
+
+
+<div class="head">
+  <h1>my school mangement System</h1>
+  <h2>this is my school i wiil be suporting you every time </h2>
+</div>
+<div id="inputs">
+    <input id="title" placeholder="الاسم بالكامل" />
+    <input id="phone" placeholder="رقم الهاتف" />
+    <input id="fee1" placeholder="رسوم التسجيل" onkeyup="formatNumber(this); getTotal()" />
+ </div>  
+ <div id="inputs2">
+    <input id="fee2" placeholder="القسط الثاني" onkeyup="formatNumber(this); getTotal()" />
+    <input id="fee3" placeholder="القسط الثالث" onkeyup="formatNumber(this); getTotal()" />
+    <input id="fee4" placeholder="القسط الرابع" onkeyup="formatNumber(this); getTotal()" />
+    <input id="fee5" placeholder="القسط الخامس" onkeyup="formatNumber(this); getTotal()" />
+ </div>  
+<div id="inputs1">
+   <input id="discount" placeholder="التخفض" onkeyup="getTotal()" />
+   <input id="category" placeholder="الفصل" />
+   <input id="count" placeholder="العدد" type="number" />
+   <input id="date" type="date" />
+   <div id="total"></div>
+</div>
+
+
+
+
+
+<button id="submit" onclick="saveData()">Create</button>
+<button onclick="deleteAll()">Delete All</button>
+
+<hr>
+<div id="allT">
+  <h3 id="allTotal"></h3>
+  <h3 id="studentsCount"></h3>
+  <input id="search" placeholder="Search By Name or Class" onkeyup="searchData(this.value)" style="width:400px;" />
+
+</div>
+
+<hr>
+
+
+
+<table>
+    <thead>
+    <tr>
+        <th>#</th>
+        <th>الاسم</th>
+        <th>الرقم</th>
+         <th> رسوم التسجيل</th>
+        <th>القسط الاول</th>
+        <th>القسط الثاني</th>
+        <th>القسط الثالث</th>
+        <th>القسط الرابع</th>
+        <th>التفيض</th>
+        <th>المبلغ المدفع</th>
+        <th>تاريخ الدفع</th>
+        <th>الفصل</th>
+        <th>تعديل</th>
+        <th>حزف</th>
+    </tr>
+    </thead> 
+    <br>
+    <tbody id="tbody"></tbody>
+</table>
+
+
+ </div>
+<script src="in.js">
+
+
+</script>
+
+</body>
+</html>
